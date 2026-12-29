@@ -1,3 +1,5 @@
+<a href="https://github.com/Azi-Labs/.github/tree/main/brand"><img src="./assets/azi-labs.png" width="72" alt="Azi Labs 品牌图标"></a>
+
 ## Az 系列
 
 <table>
@@ -27,6 +29,20 @@
       <p><strong>Az-chain</strong> · 链上实验室</p>
       <p>改动一笔转账，看看后面的区块会怎样。<br>用 44 个交互实验理解区块链。</p>
       <p><a href="https://chain.azi36.com/">动手实验</a>　·　<a href="https://github.com/Azi-Labs/Az-chain-labs">源码</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" align="center" valign="top">
+      <a href="https://screen.azi36.com/"><img src="./assets/screen.webp" width="112" alt="Az-Screen 截图与贴图"></a>
+      <p><strong>Az-Screen</strong> · 截图与贴图</p>
+      <p>框选屏幕，圈出重点。<br>把截图贴在桌面上，随时对照和标注。</p>
+      <p><a href="https://screen.azi36.com/">查看截图工具</a>　·　<a href="https://github.com/Azi-Labs/Az-Screen">源码</a></p>
+    </td>
+    <td width="420" align="center" valign="top">
+      <a href="https://azi36.com/"><img src="./assets/azi36.webp" width="112" alt="Azi36 主站"></a>
+      <p><strong>Azi36</strong> · 个人主页</p>
+      <p>浏览工具和游戏，<br>读一读它们背后的开发笔记。</p>
+      <p><a href="https://azi36.com/">访问主站</a>　·　<a href="https://github.com/Azi-Labs/Azi36">源码</a></p>
     </td>
   </tr>
 </table>
